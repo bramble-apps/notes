@@ -7,5 +7,6 @@ Bramble Notes is part of [Bramble Office](https://github.com/bramble-apps/brambl
 - Website: https://bramble-apps.github.io
 - Source code: https://github.com/bramble-apps/bramble-office
 - Report a problem: https://github.com/bramble-apps/bramble-office/issues
+- Discord: https://discord.gg/rauFYYYDTp
 
 Licence: GPL-3.0-only.
